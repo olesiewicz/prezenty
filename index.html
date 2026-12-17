@@ -16,7 +16,9 @@
     .heart { color: #bd6c75; margin-right: 3px; }
     h1 { margin: 8px 0 14px; font-family: Georgia, "Times New Roman", serif; font-weight: 500; font-size: clamp(30px, 7vw, 40px); line-height: 1.15; letter-spacing: -.8px; }
     p { margin: 0; color: #6d7169; line-height: 1.7; font-size: 15px; }
-    nav { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; max-width: 520px; margin: 26px auto 0; padding: 0 4px; }
+    .comment-note { max-width: 520px; margin: 12px auto 0; font-size: 14px; line-height: 1.6; color: #525f53; }
+    .comment-note strong { font-weight: 650; }
+    nav { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; max-width: 520px; margin: 20px auto 0; padding: 0 4px; }
     a { position: relative; isolation: isolate; display: flex; align-items: center; justify-content: center; min-width: 0; min-height: 64px; padding: 14px 10px; border-radius: 16px; color: #373c35; text-decoration: none; text-align: center; transition: transform .18s ease; }
     a::before { content: ""; position: absolute; z-index: -1; inset: -3px -4px; background: url("etykieta-akwarela.webp") center / 100% 100% no-repeat; opacity: .9; transition: opacity .18s ease; }
     a:nth-child(1)::before { filter: hue-rotate(115deg); transform: rotate(-.5deg); }
@@ -36,6 +38,7 @@
     <img class="occasion-art" src="okazje-akwarela.webp" width="960" height="320" alt="" aria-hidden="true">
     <h1>Pomysły na prezenty</h1>
     <p><span class="heart" aria-hidden="true">♥</span> Dla rodziny i przyjaciół <span aria-hidden="true">🙂</span> — wybierz osobę i zajrzyj do jej listy.</p>
+    <p class="comment-note"><strong>Dodaj komentarz ze swoim imieniem przy prezencie, który Cię zainteresował.</strong></p>
     <nav aria-label="Listy prezentów">
       <a target="_blank" rel="noopener noreferrer" aria-label="Robert — otwórz listę w nowej karcie" href="https://docs.google.com/spreadsheets/d/1N_yRgYscZEpZUkxNIVuHVncpPXpW2UI1upuv_0dLly0/edit?gid=482112835#gid=482112835"><span class="name">Robert</span></a>
       <a target="_blank" rel="noopener noreferrer" aria-label="Iga — otwórz listę w nowej karcie" href="https://docs.google.com/spreadsheets/d/12s-qPQxGN4wdQMdtZs1bI-UivHIEnPUM0Zsl3OFfw3U/edit?gid=0#gid=0"><span class="name">Iga</span></a>
