@@ -10,6 +10,23 @@
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=2">
   <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png?v=2">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=2">
+  <link rel="canonical" href="https://prezenty.olesiewicz.pl/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pl_PL">
+  <meta property="og:site_name" content="Pomysły na prezenty">
+  <meta property="og:title" content="Pomysły na prezenty — Iga, Robert i Konrad">
+  <meta property="og:description" content="Dla rodziny i przyjaciół. Zajrzyj do list Igi, Roberta i Konrada i znajdź pomysł na prezent.">
+  <meta property="og:url" content="https://prezenty.olesiewicz.pl/">
+  <meta property="og:image" content="https://prezenty.olesiewicz.pl/og-prezenty-v2.jpg">
+  <meta property="og:image:secure_url" content="https://prezenty.olesiewicz.pl/og-prezenty-v2.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Akwarelowy prezent, tort i choinka. Pomysły na prezenty dla rodziny i przyjaciół — Iga, Robert i Konrad.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Pomysły na prezenty — Iga, Robert i Konrad">
+  <meta name="twitter:description" content="Dla rodziny i przyjaciół. Zajrzyj do list Igi, Roberta i Konrada i znajdź pomysł na prezent.">
+  <meta name="twitter:image" content="https://prezenty.olesiewicz.pl/og-prezenty-v2.jpg">
   <title>Pomysły na prezenty</title>
   <style>
     * { box-sizing: border-box; }
@@ -19,7 +36,8 @@
     .occasion-art { display: flex; width: min(100%, 300px); aspect-ratio: 3 / 1; margin: 0 auto 18px; }
     .occasion-icon { display: block; width: calc(100% / 3); aspect-ratio: 1; background-image: url("okazje-akwarela.webp"); background-repeat: no-repeat; background-size: 300% 100%; }
     .occasion-gift { background-position: right center; }
-    .occasion-cake { background-position: left center; }
+    /* Compensate for the cake drawing’s larger transparent left margin. */
+    .occasion-cake { background-position: left center; transform: translateX(-10%); }
     .occasion-tree { background-position: center center; }
     .heart { color: #bd6c75; margin-right: 3px; }
     h1 { margin: 8px 0 14px; font-family: Georgia, "Times New Roman", serif; font-weight: 500; font-size: clamp(30px, 7vw, 40px); line-height: 1.15; letter-spacing: -.8px; }
